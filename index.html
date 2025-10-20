@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart People Leave at 5 — A Sharper 8–5</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container hero">
+        <div class="hero-copy">
+          <h1 class="headline">Smart People Leave at 5</h1>
+          <p class="tagline">Focus-rich days. Predictable endings. Better work by design.</p>
+          <div class="actions">
+            <a href="#trial" class="btn btn-primary" id="cta-top">Start 2–3 Week Trial</a>
+            <a href="#benefits" class="btn btn-ghost" id="cta-learn">See Benefits</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <!-- 3D-ish clock icon -->
+          <svg class="clock3d" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="g-face" cx="50%" cy="40%" r="70%">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="70%" stop-color="#e8f7f3"/>
+                <stop offset="100%" stop-color="#d9f1ec"/>
+              </radialGradient>
+              <linearGradient id="g-rim" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#83e2d2"/>
+                <stop offset="100%" stop-color="#b8a7ff"/>
+              </linearGradient>
+              <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+                <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#7b88a8" flood-opacity="0.25" />
+              </filter>
+            </defs>
+            <circle cx="100" cy="100" r="74" fill="url(#g-face)" stroke="url(#g-rim)" stroke-width="6" filter="url(#softShadow)"/>
+            <circle cx="100" cy="100" r="5" fill="#0b1220"/>
+            <rect x="98" y="58" width="4" height="46" rx="2" fill="#0b1220"/>
+            <rect x="100" y="100" width="40" height="4" rx="2" fill="#0b1220" transform="rotate(25 100 100)"/>
+          </svg>
+        </div>
+      </div>
+      <div class="mesh" aria-hidden="true"></div>
+    </header>
+
+    <main>
+      <section class="intro container reveal" aria-labelledby="intro-title">
+        <h2 id="intro-title">Why change?</h2>
+        <p>
+          After 8–9 hours, decision fatigue wins. That last hour often converts into
+          slower thinking, noisier code, and meetings that could've been tomorrow.
+        </p>
+        <p>
+          The 8–5 shift protects prime hours, boosts quality, and keeps people
+          fresh—so we ship smarter, not longer.
+        </p>
+      </section>
+
+      <section class="benefits" id="benefits" aria-labelledby="benefits-title">
+        <div class="container reveal">
+          <h2 id="benefits-title">Benefits of 8–5</h2>
+          <div class="cards">
+            <article class="card glass">
+              <div class="icon icon3d" aria-hidden="true">
+                <!-- 3D target icon -->
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="g-target" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#83e2d2"/>
+                      <stop offset="100%" stop-color="#b8a7ff"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="32" cy="32" r="22" fill="none" stroke="url(#g-target)" stroke-width="6" opacity="0.35"/>
+                  <circle cx="32" cy="32" r="14" fill="none" stroke="url(#g-target)" stroke-width="6"/>
+                  <circle cx="32" cy="32" r="5" fill="#0b1220"/>
+                </svg>
+              </div>
+              <h3>Better Focus</h3>
+              <p>Protect peak hours. Less drift, more deep work, higher quality.</p>
+            </article>
+
+            <article class="card glass">
+              <div class="icon icon3d" aria-hidden="true">
+                <!-- 3D heart icon -->
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="g-heart" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#ffb4a2"/>
+                      <stop offset="100%" stop-color="#b8a7ff"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M32 52s-16-10.5-20-18.5C8 24 16 18 22 18c4 0 6.5 2 10 6 3.5-4 6-6 10-6 6 0 14 6 10 15.5C48 41.5 32 52 32 52z" fill="url(#g-heart)"/>
+                </svg>
+              </div>
+              <h3>Happier Team</h3>
+              <p>Energy left for life = people who bring their best the next day.</p>
+            </article>
+
+            <article class="card glass">
+              <div class="icon icon3d" aria-hidden="true">
+                <!-- 3D balance icon -->
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="g-balance" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#9bd1ff"/>
+                      <stop offset="100%" stop-color="#83e2d2"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="31" y="10" width="2" height="36" rx="1" fill="#0b1220" opacity="0.85"/>
+                  <rect x="14" y="18" width="36" height="4" rx="2" fill="#0b1220" opacity="0.85"/>
+                  <path d="M10 22c2 6 8 10 12 10s10-4 12-10" fill="none" stroke="url(#g-balance)" stroke-width="4"/>
+                  <path d="M30 22c2 6 8 10 12 10s10-4 12-10" transform="matrix(-1 0 0 1 84 0)" fill="none" stroke="url(#g-balance)" stroke-width="4"/>
+                </svg>
+              </div>
+              <h3>Work–Life Balance</h3>
+              <p>Predictable end-time builds trust and sustainable momentum.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="trial container reveal" id="trial" aria-labelledby="trial-title">
+        <h2 id="trial-title">Proposed Trial: 2–3 Weeks</h2>
+        <div class="timeline">
+          <div class="tick"><span>Week 1</span></div>
+          <div class="tick"><span>Week 2</span></div>
+          <div class="tick"><span>Optional Week 3</span></div>
+          <div class="progress" aria-hidden="true"></div>
+        </div>
+        <ul class="steps" role="list">
+          <li>
+            <span class="step-badge">1</span>
+            Align: Teams adopt 8–5. Coverage needs logged upfront; emergencies still covered.
+          </li>
+          <li>
+            <span class="step-badge">2</span>
+            Focus: Deep work before lunch. Meetings timeboxed and purposeful.
+          </li>
+          <li>
+            <span class="step-badge">3</span>
+            Review: Quick pulse on quality, throughput, and energy. Decide to roll out.
+          </li>
+        </ul>
+        <div class="cta-bottom">
+          <button class="btn btn-primary" id="cta-bottom">Try It!</button>
+          <p class="microcopy">No policy change yet—just a lightweight experiment.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footnote">Made with focus, not overtime.</p>
+      </div>
+    </footer>
+
+    <div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
+
