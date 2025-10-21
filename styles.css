@@ -168,6 +168,50 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
+.research-highlight {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 32px 0;
+  padding: 24px;
+  background: rgba(131, 226, 210, 0.1);
+  border-radius: 16px;
+  border: 1px solid rgba(131, 226, 210, 0.2);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.stat .number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.stat .label {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.3;
+}
+
+.research-note {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+}
+
 main h2 {
   margin: 0 0 20px;
   font-size: 2rem;
@@ -360,6 +404,58 @@ main h2 {
   opacity: 1;
 }
 
+.firework {
+  position: fixed;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  animation: firework-burst 1.5s ease-out forwards;
+  box-shadow: 0 0 6px currentColor;
+}
+
+@keyframes firework-burst {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translate(calc(var(--vx) * 0.5), calc(var(--vy) * 0.5)) scale(1.2);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(var(--vx), var(--vy)) scale(0);
+    opacity: 0;
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOutRight {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(30px);
@@ -403,6 +499,13 @@ main h2 {
   .btn {
     width: 100%;
     max-width: 280px;
+  }
+  .research-highlight {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .stat .number {
+    font-size: 2rem;
   }
 }
 
