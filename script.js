@@ -41,33 +41,51 @@ function createFirework(x, y) {
     if (firework.parentNode) {
       firework.parentNode.removeChild(firework);
     }
-  }, 1500); // Longer duration for bigger effect
+  }, 2000); // Even longer duration for extended celebration
 }
 
 function showFireworks() {
   const viewportWidth = window.innerWidth;
   const viewportHeight = window.innerHeight;
   
-  // Create fireworks across the entire page
-  for (let i = 0; i < 12; i++) {
+  // Initial burst - 20 fireworks
+  for (let i = 0; i < 20; i++) {
     setTimeout(() => {
-      // Spread fireworks across the entire viewport
       const x = Math.random() * viewportWidth;
       const y = Math.random() * viewportHeight;
       createFirework(x, y);
-    }, i * 150);
+    }, i * 100);
   }
   
-  // Add some extra fireworks in the center area
-  setTimeout(() => {
-    for (let i = 0; i < 6; i++) {
+  // Continuous fireworks for 1 minute (60 seconds)
+  const fireworkInterval = setInterval(() => {
+    // Create 2-4 fireworks every 800ms
+    const count = 2 + Math.floor(Math.random() * 3);
+    for (let i = 0; i < count; i++) {
       setTimeout(() => {
-        const centerX = viewportWidth / 2 + (Math.random() - 0.5) * 400;
-        const centerY = viewportHeight / 2 + (Math.random() - 0.5) * 400;
-        createFirework(centerX, centerY);
-      }, i * 100);
+        const x = Math.random() * viewportWidth;
+        const y = Math.random() * viewportHeight;
+        createFirework(x, y);
+      }, i * 200);
     }
-  }, 500);
+  }, 800);
+  
+  // Stop after 60 seconds
+  setTimeout(() => {
+    clearInterval(fireworkInterval);
+    console.log('🎆 Fireworks celebration complete!');
+  }, 60000);
+  
+  // Special finale burst at 55 seconds
+  setTimeout(() => {
+    for (let i = 0; i < 15; i++) {
+      setTimeout(() => {
+        const x = Math.random() * viewportWidth;
+        const y = Math.random() * viewportHeight;
+        createFirework(x, y);
+      }, i * 50);
+    }
+  }, 55000);
 }
 
 function initScrollReveal() {
